@@ -8,9 +8,10 @@ public class Lab_CheatSheet {
 		int thing4 = 5;
 
 		//conversions//
-		Integer.parseInt("1");
+		Integer.parseInt("1"); // convert string to integer
+		Integer.toString(4); // converts integer to string
 		Character.isAlphabetic('A');
-		String.valueOf(" ").isBlank();
+		String.valueOf(" ").isBlank();//checks if the space is blank
 		
 		Character.toString(' '); //converts a character to a string
 		String s = "ABC"; // establishes a new variable
